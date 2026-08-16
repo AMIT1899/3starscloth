@@ -1,0 +1,219 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+   box-shadow: 0 0 8px;
+}
+.nevcontainer{
+ display: flex;
+  background-image: url(./background1.jpg);
+  color: white;
+}
+.nevbar{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    gap: 150px;
+   border-radius: 1%;
+   justify-content: center;
+    align-items: center;
+    
+   
+}
+.logo img{
+   height: 75px;
+   width: 85px;
+   margin-left: 100px;
+}
+.right{
+    gap: 20px;
+   
+ }
+input{
+   margin-top: 20px;
+    height: 30px;
+    width: 500px;  
+ }
+ button{
+    height: 40px;
+    width: 90px;
+    border-radius: 5%;
+    background-color: azure;
+    box-shadow: 0 0 2px;
+    font-style: arial;
+ }
+ button:hover{
+    box-shadow: 0 0 3px;
+    height: 42px;
+    width: 95px;
+ }
+.list{
+   display: flex;
+   gap: 120px;
+   list-style: none;
+   font-size: 20px;
+   justify-content: center;
+   /* box-shadow:2px 0 0px ; */
+   border: 0;
+}
+.list2{
+   display: none;
+   position: relative;
+   list-style: none;
+   box-shadow: 0 0 2px;
+   background-color: cornsilk;
+   width: 90px;
+   align-items: center;
+   justify-items: center;
+   
+}
+li:hover .list2 {
+   display: block;
+   z-index: 1;
+   position: absolute;
+   cursor: pointer;
+   
+}
+.nev2{
+      font-family: "Sofia", sans-serif
+}
+.nev2 select{
+   width: 90px;
+   height: 30px;
+    font-family: "Sofia", sans-serif;
+}
+.heading {
+   padding-top: 20px;
+  justify-content: center;
+   justify-items: center;
+   font-size: 40px;
+}
+.cardsection2{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+ justify-content: space-evenly;
+ /* background-image: linear-gradient(url(./background1.jpg)); */
+ 
+}
+
+.cardcontainer{
+   padding-top: 50px;
+  display: flex;
+   justify-items: center;
+   display: flex;
+   flex-wrap: wrap;
+}
+
+.card{
+   height: 300px;
+   width: 280px;
+   /* border-radius: 10%; */
+   justify-items: center;
+   /* background-color: color-mix( red,blue,green); */
+   /* background-image: url(./backgroundcard.jpg); */
+  
+  
+}
+.card:hover{
+   height: 304px;
+   width: 284px;
+   box-shadow: 0 0 2px;
+   transition: .5s;
+   border-radius: 10%;
+ 
+}
+.imgsection span{
+   position: absolute;
+   z-index: 1;
+   height: 20px;
+   width: 50px;
+   background-color:rgb(159, 40, 40);
+   border-radius: 20%;
+   margin-top: 10px;
+   color: white;
+   justify-items: center;
+   align-items: center;
+
+}
+.imgsection img{
+   height: 220px;
+   width: 230px;
+   margin-top: 10px;
+  border-radius: 5%;
+  position: relative;
+  box-shadow: 0 0px 2px;
+}
+.catogery{
+    padding-top: 30px;
+  justify-content: center;
+   justify-items: center;
+   font-size: 40px;
+}
+.catogerysec{
+   justify-items: center;
+   align-items: center;
+   display: flex;
+   justify-content: center;
+   justify-content: space-evenly;
+}
+.offer{
+    position: absolute;
+   z-index: 1;
+   height: 20px;
+   width: 30px;
+   background-color: rgb(195, 193, 193);
+   border-radius: 20%;
+   margin-top: 10px;
+
+}
+.rating{
+    position: absolute;
+   z-index: 2;
+   height: 25px;
+   width: 40px;
+   background-color: rgb(236, 201, 4);
+   border-radius: 20%;
+   display: flex;
+   justify-items: center;
+   align-items: center;
+   
+}
+.lowerhead p{
+   justify-content: center;
+   font-size: 40px;
+   align-content: center;
+   display: grid;
+   margin-top: 15px;
+}
+.lowercardcontainer{
+   display: flex;
+   justify-content: center;
+   justify-content: space-evenly;
+  
+}
+.jeanshead p{
+    justify-content: center;
+   font-size: 40px;
+   align-content: center;
+   display: grid;
+   margin-top: 15px;
+}
+.jeanscard{
+   display: flex;
+   justify-content: center;
+   justify-content: space-evenly;
+}
+.discription{
+   height: 100px;
+   width: 1000px;
+   margin-top: 150px;
+   font-size: 30px;
+  font-family: "Sofia", sans-serif;
+  margin-left: 20%;
+
+}
+.footer{
+   font-size: 20px;
+}
